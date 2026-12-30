@@ -1,0 +1,12 @@
+numpy
+rasterio
+matplotlib
+requests
+scipy
+fastapi
+uvicorn
+pillow
+langgraph
+langchain-groq
+geopandas
+earthengine-api
