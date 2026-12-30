@@ -27,7 +27,7 @@ Cloud project registered for noncommercial Earth Engine use, and a Groq API key.
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cu130
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-phase3.txt -r requirements-phase4.txt -r requirements-buildings.txt -r requirements-phase5.txt -r requirements-phase6.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -c "import ee; ee.Authenticate()"
 ```
 
